@@ -1,7 +1,6 @@
 import { Component, OnDestroy, OnInit } from '@angular/core';
-import type { HostEventMap } from '../../../shell/src/app/host-services';
-
-declare global { interface Window { __HOST_SERVICES__?: { subscribe<K extends keyof HostEventMap>(event: K, handler: (payload: HostEventMap[K]) => void): () => void }; } }
+type AccountSelectedPayload = { accountId: string; accountName: string };
+declare global { interface Window { __HOST_SERVICES__?: { subscribe(event: 'ACCOUNT_SELECTED', handler: (payload: AccountSelectedPayload) => void): () => void }; } }
 
 @Component({
   selector: 'app-accounts-remote',
