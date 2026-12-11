@@ -1,0 +1,5 @@
+{
+  "dashboard": "http://localhost:4201/remoteEntry.json",
+  "accounts": "http://localhost:4202/remoteEntry.json",
+  "payments": "http://localhost:4203/remoteEntry.json"
+}
